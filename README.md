@@ -4,7 +4,7 @@ An independent browser extension and study tool designed to help users prepare f
 
 ## Features
 - Free sample practice questions included
-- One-time digital license ($8.99) to unlock the full question bank instantly inside the extension (no recurring subscription)
+- One-time digital license ($8.99 subject to change) to unlock the full question bank instantly inside the extension (no recurring subscription)
 
 ## Support
 For questions or customer support, please contact: 你的对外客服邮箱@example.com
