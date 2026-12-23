@@ -7,4 +7,4 @@ An independent browser extension and study tool designed to help users prepare f
 - One-time digital license ($8.99 subject to change) to unlock the full question bank instantly inside the extension (no recurring subscription)
 
 ## Support
-For questions or customer support, please contact: 你的对外客服邮箱@example.com
+For questions or customer support, please contact: civilservice.prep@yahoo.com
