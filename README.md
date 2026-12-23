@@ -1,2 +1,10 @@
-# civil-service-exam-prep
-civil-service-exam-preparation
+# Civil Service Exam Preparation
+
+An independent browser extension and study tool designed to help users prepare for civil service exams through interactive practice questions and study guides.
+
+## Features
+- Free sample practice questions included
+- One-time digital license ($8.99) to unlock the full question bank instantly inside the extension (no recurring subscription)
+
+## Support
+For questions or customer support, please contact: 你的对外客服邮箱@example.com
