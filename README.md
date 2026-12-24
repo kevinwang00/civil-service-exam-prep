@@ -4,9 +4,15 @@ An independent browser extension and study tool designed to help users prepare f
 
 **Quick Links:** [Privacy Policy](#privacy-policy) | [Terms of Use](#terms-of-use) | [Support](#support)
 
+## Available Extensions
+- **NYS Civil Service – Promotion Opportunities in Transportation Management at G-27/M-2,G-29/M-3,M-4, M-5,M-6, M-7 ALL(Unofficial)**  
+  Practice question bank for New York State Transportation Management promotional exams. Includes free sample questions; full access unlocked via a **$8.99 one-time purchase** (no recurring subscription; price subject to change).
+- *More state and local civil service exam prep extensions coming soon.*
+
 ## Features
-- Free sample practice questions included
-- One-time digital license ($8.99 subject to change) to unlock the full question bank instantly inside the extension (no recurring subscription)
+- **Free Sample Questions:** Try fixed sample questions for each applicable exam level before purchasing.
+- **One-Time Digital License:** Pay once per extension (starting at **$8.99** for Transportation Management, subject to change) to unlock the full question bank—no recurring subscriptions.
+- **Offline Study & Progress Tracking:** Practice offline for up to 15 days after verification, with automatic local saving for scores, flags, and unfinished sessions.
 
 ## Support
 For questions or customer support, please contact: [civilservice.prep@yahoo.com](mailto:civilservice.prep@yahoo.com)
