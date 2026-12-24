@@ -1,4 +1,4 @@
-# Civil Service Exam Preparation
+# New York State Civil Service Exam Preparation
 
 An independent browser extension and study tool designed to help users prepare for civil service exams through interactive practice questions and study guides.
 
